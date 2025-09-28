@@ -1,0 +1,43 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.wonders{
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+}
+
+.wonder{
+    padding: 20px;
+    background: white;
+    box-shadow: 0px 0px 10px gray;
+    width: 300px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    cursor:crosshair;
+}
+
+.wonder:hover, .wonder:focus{
+    outline: 2px solid darkorange;
+}
+
+.card h1, img, p, h2, a{
+    padding: 2px;
+    margin: 0px;
+}
+
+.card.activate{
+    width: 700px;
+    outline: 2px solid black;
+    box-shadow: 0 0 10px black;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 10px;
+}
